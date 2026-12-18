@@ -86,6 +86,92 @@ As Joanium Skills grows, so will the power inside it.
 
 ---
 
+## 50 everyday skills
+
+Expand a category to browse the skills. Try asking “What can I cook with these ingredients?” or “Help me split trip expenses.”
+
+<details>
+<summary>Meals and home routines</summary>
+
+- [Pantry Meal Planner](Joanium/PantryMealPlanner.md)
+- [Grocery List Builder](Joanium/GroceryListBuilder.md)
+- [Batch Cooking Schedule](Joanium/BatchCookingSchedule.md)
+- [Grocery Unit Price Comparison](Joanium/GroceryUnitPriceComparison.md)
+- [Shared Chore Rotation](Joanium/SharedChoreRotation.md)
+- [Quick Room Reset](Joanium/QuickRoomReset.md)
+- [Laundry Day Planner](Joanium/LaundryDayPlanner.md)
+- [Home Maintenance Calendar](Joanium/HomeMaintenanceCalendar.md)
+- [Decluttering Session](Joanium/DeclutteringSession.md)
+- [House Sitter Handoff](Joanium/HouseSitterHandoff.md)
+
+</details>
+
+<details>
+<summary>Bills, shopping and expenses</summary>
+
+- [Subscription Audit](Joanium/SubscriptionAudit.md)
+- [Bill Timing Planner](Joanium/BillTimingPlanner.md)
+- [Shared Expense Split](Joanium/SharedExpenseSplit.md)
+- [Refund Follow Up](Joanium/RefundFollowUp.md)
+- [Return Window Tracker](Joanium/ReturnWindowTracker.md)
+- [Warranty Claim Organizer](Joanium/WarrantyClaimOrganizer.md)
+- [Service Quote Comparison](Joanium/ServiceQuoteComparison.md)
+- [Purchase Decision Check](Joanium/PurchaseDecisionCheck.md)
+- [Utility Bill Review](Joanium/UtilityBillReview.md)
+- [Reimbursement Packet](Joanium/ReimbursementPacket.md)
+
+</details>
+
+<details>
+<summary>Family, moving and travel</summary>
+
+- [Errand Route Planner](Joanium/ErrandRoutePlanner.md)
+- [Family Pickup Schedule](Joanium/FamilyPickupSchedule.md)
+- [School Notice Digest](Joanium/SchoolNoticeDigest.md)
+- [Caregiver Shift Handoff](Joanium/CaregiverShiftHandoff.md)
+- [Appointment Prep Sheet](Joanium/AppointmentPrepSheet.md)
+- [Moving Week Checklist](Joanium/MovingWeekChecklist.md)
+- [Rental Walkthrough Record](Joanium/RentalWalkthroughRecord.md)
+- [Address Change Checklist](Joanium/AddressChangeChecklist.md)
+- [Travel Packing List](Joanium/TravelPackingList.md)
+- [Travel Connection Check](Joanium/TravelConnectionCheck.md)
+
+</details>
+
+<details>
+<summary>Time, study and careers</summary>
+
+- [Weekly Capacity Planner](Joanium/WeeklyCapacityPlanner.md)
+- [Task Stuck Rescue](Joanium/TaskStuckRescue.md)
+- [Interrupted Work Recovery](Joanium/InterruptedWorkRecovery.md)
+- [Exam Revision Calendar](Joanium/ExamRevisionCalendar.md)
+- [Practice Mistake Review](Joanium/PracticeMistakeReview.md)
+- [Active Recall Cards](Joanium/ActiveRecallCards.md)
+- [Job Application Tracker](Joanium/JobApplicationTracker.md)
+- [Resume Evidence Match](Joanium/ResumeEvidenceMatch.md)
+- [Interview Story Bank](Joanium/InterviewStoryBank.md)
+- [Workload Renegotiation](Joanium/WorkloadRenegotiation.md)
+
+</details>
+
+<details>
+<summary>Communication, outings and personal records</summary>
+
+- [Difficult Conversation Rehearsal](Joanium/DifficultConversationRehearsal.md)
+- [Polite Decline Draft](Joanium/PoliteDeclineDraft.md)
+- [Personal Check In](Joanium/PersonalCheckIn.md)
+- [Group Availability Finder](Joanium/GroupAvailabilityFinder.md)
+- [Accessible Outing Planner](Joanium/AccessibleOutingPlanner.md)
+- [Guest Meal Coordination](Joanium/GuestMealCoordination.md)
+- [Customer Support Escalation](Joanium/CustomerSupportEscalation.md)
+- [Form Preparation Checklist](Joanium/FormPreparationChecklist.md)
+- [Photo Library Cleanup](Joanium/PhotoLibraryCleanup.md)
+- [Personal Document Filing](Joanium/PersonalDocumentFiling.md)
+
+</details>
+
+---
+
 ## 🌍 Built for Builders
 
 Joanium Skills is made for people who like shipping things.
@@ -113,6 +199,8 @@ For a cleaner and more visual experience, visit:
 ## 🤝 Contributing
 
 Great skills deserve to be shared.
+
+See [the skill writing guide](AGENTS.md) for the two-field format and worked example requirements.
 
 If you have a skill that could help others, contribute it and help grow the Joanium ecosystem.
 
